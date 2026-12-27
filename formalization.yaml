@@ -1,0 +1,127 @@
+version: v0.4
+
+project:
+  name: "Erdős 1035 — Independent Lean formalization of the spanning hypercube theorem first proved by Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer"
+  description: >-
+    Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer gave the
+    first proof of Erdős Problem 1035 and the first Lean proof. This
+    independent Lean formalization of their theorem shows that there is
+    a constant c > 0 such that, for every natural number n, every simple
+    graph on 2^n vertices with minimum degree strictly greater than
+    (1 − c) 2^n contains a spanning copy of the n-dimensional hypercube.
+    We use a smaller constant than the paper and prove the full
+    existential statement from Formal Conjectures.
+  authors:
+    - Tokengrinder
+  responsible_maintainers:
+    - Tokengrinder
+  license: Apache-2.0
+
+sources:
+  - title: "Spanning hypercubes in graphs of high minimum degree"
+    authors:
+      - Will Howe
+      - Grant Huffman
+      - Jensen Kohlmeyer
+      - Liam Kruer
+    id: "https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf"
+    type: paper
+    location: "Theorem 1 and its proof"
+    relationship: formalizes
+    note: >-
+      The four authors proved the result first. We follow their
+      mathematical argument, choosing a smaller constant to simplify
+      the finite range and several estimates.
+  - title: "Erdős Problems, problem 1035"
+    id: "https://www.erdosproblems.com/1035"
+    type: other
+    relationship: formalizes
+    note: "The question asks for one positive constant for all dimensions."
+
+related_formalizations:
+  - id: "https://github.com/Ghuffy1/erdos-1035/tree/c57dc858acc3aa88cf3f04f3a9c6166065d920a5"
+    relationship: independent
+    note: >-
+      Howe, Huffman, Kohlmeyer and Kruer also gave the first Lean proof.
+      Their development was checked separately. The proof here was
+      written independently from the paper and uses none of their code.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/ErdosProblems/1035.lean"
+    relationship: adapts
+    note: >-
+      The Formal Conjectures Authors supplied the exact statement.
+      The catalogue attributes have been omitted and a proof supplied.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean"
+    relationship: adapts
+    note: >-
+      The hypercube definition, decidability instance and adjacency
+      lemma come from the same Formal Conjectures revision.
+
+classification:
+  arxiv:
+    - math.CO
+  msc2020:
+    - 05C35
+    - 05C80
+
+status:
+  scope: >-
+    The quantified statement is proved in full, including dimension zero.
+    The explicit constant from the paper is outside the claim.
+    The only placeholder is the separate Comparator target in Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  main_results:
+    - declaration: Erdos1035.erdos_1035
+      file: Spanning.lean
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: comparator.json
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex located and studied the paper, worked out the adaptations,
+        wrote and shortened the independent Lean proof, checked it against
+        the official statement and prepared the verification files.
+      prompting_notes: >-
+        The maintainer requested a proof of the exact Formal Conjectures
+        statement based on the paper, with explicit credit to the four
+        authors and no reuse of their Lean source.
+  notes: >-
+    AI contributed the Lean implementation and verification. The
+    mathematics and the first formalization are due to Howe, Huffman,
+    Kohlmeyer and Kruer.
+
+fidelity:
+  divergences: >-
+    With D = 2^64 and N = D^16 we use min(1/(2 D^10), 2^(-N)).
+    For dimensions at most N the degree condition is impossible.
+    In higher dimensions the proof uses the paper's bipartite
+    placement strategy. We require no extra hypothesis and retain the
+    official DecidableRel instance parameter.
+
+review:
+  status: self-assessed
+  notes: >-
+    An earlier version was reviewed before shortening. The final proof
+    was checked by Lean, compared with the pinned statement and replayed
+    with leanchecker. No independent human review of the final code or
+    endorsement by the paper's authors is claimed.
+
+alignment:
+  namespace: Erdos1035
+  statements:
+    - source: "Erdős Problem 1035, affirmative answer"
+      lean: Erdos1035.erdos_1035
+      module: Spanning
+      status: proved

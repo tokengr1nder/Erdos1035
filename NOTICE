@@ -1,0 +1,23 @@
+Erdős Problem 1035
+
+Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer gave
+the first mathematical proof and the first Lean proof. This independent
+formalization follows their paper, Spanning hypercubes in graphs of high
+minimum degree, Theorem 1 (2026).
+https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf
+
+Portions from Formal Conjectures
+Copyright 2026 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.
+
+The statement in Spanning.lean and Challenge.lean is taken from
+https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/ErdosProblems/1035.lean
+
+The hypercube definition, instance and adjacency lemma in
+Spanning/Cube.lean and Challenge.lean are taken from
+https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean
+
+The module headers, imports and surrounding documentation have been
+adapted for this standalone project. Catalogue attributes are omitted.
+Spanning.lean supplies a proof of the statement. Challenge.lean retains
+a placeholder for the statement comparison only.
