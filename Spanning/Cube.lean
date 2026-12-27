@@ -15,7 +15,7 @@ limitations under the License.
 -/
 -- From google-deepmind/formal-conjectures, commit d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
 -- FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean
--- Only the module and import boilerplate has changed.
+-- Adapted the imports and used a direct symmetry proof to avoid a module-private simp lemma.
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Copy
@@ -41,7 +41,7 @@ open scoped Finset
 vectors, and two vertices are adjacent when they differ in exactly one coordinate. -/
 def hypercube (n : ℕ) : SimpleGraph (Fin n → Bool) where
   Adj u v := #{i | u i ≠ v i} = 1
-  symm.symm _ _ := by simp [eq_comm]
+  symm.symm _ _ h := (congrArg Finset.card (Finset.filter_congr fun _ _ => ne_comm)).trans h
   loopless.irrefl _ := by simp
 
 instance (n : ℕ) : DecidableRel (hypercube n).Adj :=

@@ -54,7 +54,9 @@ related_formalizations:
     relationship: adapts
     note: >-
       The hypercube definition, decidability instance and adjacency
-      lemma come from the same Formal Conjectures revision.
+      lemma come from the same Formal Conjectures revision. We give
+      symmetry a direct proof so that the two modules generate the
+      same proof terms. The graph is definitionally equal to the original.
 
 classification:
   arxiv:

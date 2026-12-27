@@ -34,12 +34,17 @@ The axiom list is `[propext, Classical.choice, Quot.sound]`.
 The release check compared the theorem header and the entire
 `SimpleGraph` block with the [problem statement](https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/ErdosProblems/1035.lean)
 and [hypercube source](https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean)
-at the same Formal Conjectures commit. The texts agree. For a separate
-type check, we renamed the reference cube to avoid a declaration clash
-and defined `OfficialTarget` to be the resulting official proposition.
-Lean accepted the following without a conversion lemma.
+at the same Formal Conjectures commit. The theorem header is identical.
+The only difference inside the graph block is the proof of symmetry.
+A direct use of `Finset.filter_congr` and `ne_comm` avoids a private
+simplifier lemma whose name would otherwise differ between modules.
+
+To check the definition and the theorem independently, we renamed the
+original graph to `officialCube` and used it in the original proposition,
+called `OfficialTarget`. Lean accepted both checks.
 
 ```lean
+theorem verifiedCube (n : Nat) : SimpleGraph.hypercube n = SimpleGraph.officialCube n := rfl
 theorem verifiedOfficial : OfficialTarget := Erdos1035.erdos_1035
 ```
 

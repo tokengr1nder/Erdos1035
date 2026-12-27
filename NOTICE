@@ -18,6 +18,8 @@ Spanning/Cube.lean and Challenge.lean are taken from
 https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean
 
 The module headers, imports and surrounding documentation have been
-adapted for this standalone project. Catalogue attributes are omitted.
+adapted for this standalone project. The proof of symmetry uses
+Finset.filter_congr and ne_comm directly. The adjacency relation is
+unchanged. Catalogue attributes are omitted.
 Spanning.lean supplies a proof of the statement. Challenge.lean retains
 a placeholder for the statement comparison only.
