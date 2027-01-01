@@ -66,6 +66,6 @@ separate [Comparator statement](Challenge.lean). The proof has no placeholders.
 
 OpenAI Codex wrote and checked the Lean development under the direction
 of Tokengrinder. The [formalization record](formalization.yaml) describes
-the sources, adaptations and review. This project is licensed under
-[Apache 2.0](LICENSE). See [NOTICE](NOTICE) for the portions from Formal
+the sources, adaptations and review.
+This project is licensed under the [GNU General Public License, version 3](LICENSE), and the Formal Conjectures statement and hypercube code remain under the [Apache License 2.0](LICENSES/Apache-2.0.txt). See [NOTICE](NOTICE) for the portions from Formal
 Conjectures.

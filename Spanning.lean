@@ -21,6 +21,12 @@ limitations under the License.
 -/
 -- Statement from FormalConjectures/ErdosProblems/1035.lean at d3dbc6f.
 -- Replaced the conjecture attributes and placeholder with a proof.
+/-
+The Apache notice above covers the Formal Conjectures statement.
+The proof and other original contributions are licensed under the GNU General Public License, version 3.
+Copyright 2026 Tokengrinder.
+SPDX-License-Identifier: GPL-3.0-only
+-/
 module
 
 public import Spanning.Selection

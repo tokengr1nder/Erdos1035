@@ -16,6 +16,12 @@ limitations under the License.
 -- From google-deepmind/formal-conjectures, commit d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
 -- FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean
 -- Adapted the imports and used a direct symmetry proof to avoid a module-private simp lemma.
+/-
+The Apache notice above covers the Formal Conjectures hypercube definition, instance and adjacency lemma.
+Original contributions are licensed under the GNU General Public License, version 3.
+Copyright 2026 Tokengrinder.
+SPDX-License-Identifier: GPL-3.0-only
+-/
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Copy

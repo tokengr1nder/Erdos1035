@@ -23,3 +23,5 @@ Finset.filter_congr and ne_comm directly. The adjacency relation is
 unchanged. Catalogue attributes are omitted.
 Spanning.lean supplies a proof of the statement. Challenge.lean retains
 a placeholder for the statement comparison only.
+
+This project is licensed under the GNU General Public License, version 3, and the Formal Conjectures statement and hypercube code remain under the Apache License 2.0.

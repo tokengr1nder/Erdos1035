@@ -15,6 +15,12 @@ limitations under the License.
 -/
 -- Statement and cube from Formal Conjectures at d3dbc6f0a6e87ee69238d653b045db30ca5a6c63.
 -- Modified for a standalone comparison. See NOTICE for the source files.
+/-
+The Apache notice above covers the Formal Conjectures statement and hypercube definitions.
+Original contributions are licensed under the GNU General Public License, version 3.
+Copyright 2026 Tokengrinder.
+SPDX-License-Identifier: GPL-3.0-only
+-/
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Copy

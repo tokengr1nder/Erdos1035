@@ -1,4 +1,8 @@
 /-
+Copyright 2026 Tokengrinder.
+SPDX-License-Identifier: GPL-3.0-only
+-/
+/-
 Mathematics by Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer,
 "Spanning hypercubes in graphs of high minimum degree", Theorem 1 (2026).
 This independent development follows the paper.
