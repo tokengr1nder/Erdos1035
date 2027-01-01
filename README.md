@@ -1,5 +1,7 @@
 # Erdős problem 1035 in Lean
 
+[Palomar entry](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000201) · [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1035.lean) · [Erdős problem 1035](https://www.erdosproblems.com/1035)
+
 **Solved. The answer is yes.** This is a complete Lean proof of
 [Erdős problem 1035](https://www.erdosproblems.com/1035).
 
