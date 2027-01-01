@@ -1,12 +1,14 @@
-# Erdős Problem 1035 — Spanning hypercubes in dense graphs
+# Erdős problem 1035 in Lean
 
-Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer gave the
-first proof in [*Spanning hypercubes in graphs of high minimum degree*](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf)
-(Theorem 1, 2026). They also wrote the [original Lean proof](https://github.com/Ghuffy1/erdos-1035/tree/c57dc858acc3aa88cf3f04f3a9c6166065d920a5).
+**Solved. The answer is yes.** This is a complete Lean proof of
+[Erdős problem 1035](https://www.erdosproblems.com/1035).
 
-This project gives an independent Lean formalization of their paper.
-The theorem [`Erdos1035.erdos_1035`](Spanning.lean) answers
-[Erdős Problem 1035](https://www.erdosproblems.com/1035) affirmatively.
+The theorem is due to Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer,
+[*Spanning hypercubes in graphs of high minimum degree*](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf)
+(Theorem 1, 2026), who also wrote the [first Lean proof](https://github.com/Ghuffy1/erdos-1035/tree/c57dc858acc3aa88cf3f04f3a9c6166065d920a5).
+The Lean proof here is independent of theirs and follows their paper.
+
+The theorem [`Erdos1035.erdos_1035`](Spanning.lean) says the following.
 
 There is a constant $c>0$ such that for every natural number $n$, every
 simple graph on $2^n$ vertices with minimum degree strictly greater than
